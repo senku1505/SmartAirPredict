@@ -43,12 +43,6 @@ Set all four values in `.env`. The script does not read the file by itself. The 
 
 | What you see | Cause and fix |
 | --- | --- |
-| Dashboard has empty charts and `--` values | `index.html` is missing its scripts. Add the three lines below before `</body>` |
+| Live cards stay at `Connecting...` | No data in the database, or its URL or read rules are wrong |
 | `secrets.h: No such file or directory` | It must sit in the same folder as the `.ino` file |
 | `SMS skipped - Twilio credentials not set` | Load `.env` as shown above |
-
-```html
-<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
-<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
-<script src="app.js"></script>
-```

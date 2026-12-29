@@ -2,7 +2,9 @@
 
 SmartAir Predict reads air quality from an ESP32 sensor into Firebase, with a web dashboard and SMS alerts.
 
-> The dashboard is currently blank: `index.html` no longer loads Firebase or `app.js`. See [setup](docs/setup.md#common-problems).
+![Dashboard history chart for Wadala, drawn from simulated data](docs/screenshot.png)
+
+*History view, showing simulated data.*
 
 ## Features
 
@@ -18,11 +20,17 @@ ESP32 (Arduino C++), Firebase Realtime Database, HTML, CSS, JavaScript, Chart.js
 
 ## Quick start
 
-The model script runs without hardware or keys:
+The dashboard runs without hardware; its history charts use simulated data:
 
 ```bash
 git clone https://github.com/senku1505/SmartAirPredict.git
 cd SmartAirPredict
+python3 -m http.server 8080
+```
+
+Open http://localhost:8080. The model script needs no hardware or keys either:
+
+```bash
 python3 -m venv venv && . venv/bin/activate
 pip install numpy pandas requests scikit-learn
 python3 ml_model.py

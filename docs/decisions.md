@@ -10,7 +10,6 @@
 
 ## Known limits
 
-- The dashboard does not load its scripts
 - The forecast on the page does not use the model
 - The model's target is calculated from its own inputs by the same formula, so its R² says nothing about forecast accuracy
 - The AQI formula is copied in four places
@@ -18,8 +17,7 @@
 
 ## What to improve next
 
-1. Restore the three script tags
-2. Calibrate against a reference monitor, or use a PM2.5 sensor
-3. Train on measured data to predict a later time, and use that model in the dashboard
-4. Add `requirements.txt` and tests for the AQI formula
-5. Restrict Firebase read and write rules
+1. Calibrate against a reference monitor, or use a PM2.5 sensor
+2. Train on measured data to predict a later time, and use that model in the dashboard
+3. Add `requirements.txt` and tests for the AQI formula
+4. Restrict Firebase read and write rules
