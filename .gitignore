@@ -38,3 +38,4 @@ hardware/secrets.h
 
 # ── OS ─────────────────────────────────────────────────────────────────────
 Thumbs.db
+hardware/smartair_esp32/secrets.h
